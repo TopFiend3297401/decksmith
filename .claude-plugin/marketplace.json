@@ -1,0 +1,11 @@
+{
+  "name": "decksmith",
+  "owner": { "name": "Jamie Dean" },
+  "plugins": [
+    {
+      "name": "decksmith",
+      "source": "./",
+      "description": "Generate PowerPoint (.pptx) presentations from a JSON deck spec — zero dependencies, brandable theme, seven slide types."
+    }
+  ]
+}
