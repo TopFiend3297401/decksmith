@@ -599,6 +599,15 @@ def main():
     if len(sys.argv) != 3:
         raise SystemExit("usage: build_deck.py <spec.json> <out.pptx>")
     spec_path, out_path = sys.argv[1], sys.argv[2]
+
+    # A bare filename lands in DECKSMITH_OUTPUT_DIR when set — point that at a
+    # synced folder (Nextcloud, Syncthing, …) and every deck arrives on every
+    # machine. An explicit path in the argument always wins.
+    import os
+    out_dir = os.environ.get("DECKSMITH_OUTPUT_DIR")
+    if out_dir and os.sep not in out_path:
+        os.makedirs(out_dir, exist_ok=True)
+        out_path = os.path.join(out_dir, out_path)
     with open(spec_path) as f:
         spec = json.load(f)
 

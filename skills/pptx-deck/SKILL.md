@@ -70,6 +70,13 @@ A `bullets` entry is either a plain string or
 - Keep claims honest: a pitch that overstates gets the user embarrassed in
   the room.
 
+## Output location
+
+If the environment sets `DECKSMITH_OUTPUT_DIR`, a bare output filename lands
+there (an explicit path always wins). Users typically point it at a synced
+folder (Nextcloud/Syncthing) so decks appear on all their machines — prefer a
+bare filename unless the user names a destination.
+
 ## Limitations (v0.1)
 
 Text and shapes only — no images, charts, or speaker notes yet. Wide tables
