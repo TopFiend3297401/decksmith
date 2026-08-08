@@ -1,0 +1,6 @@
+{
+  "name": "decksmith",
+  "version": "0.1.0",
+  "description": "Generate PowerPoint (.pptx) presentations from a JSON deck spec — zero dependencies, brandable theme, seven slide types.",
+  "author": { "name": "Jamie Dean" }
+}

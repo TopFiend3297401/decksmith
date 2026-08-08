@@ -1,0 +1,29 @@
+{
+  "meta": { "title": "Example deck", "author": "decksmith" },
+  "footer": "decksmith example",
+  "slides": [
+    { "type": "title", "title": "decksmith", "subtitle": "JSON in, PowerPoint out", "date": "2026" },
+    { "type": "section", "number": "01", "title": "Slide types", "subtitle": "Seven of them" },
+    { "type": "bullets", "kicker": "BULLETS", "title": "A bullets slide",
+      "bullets": [
+        "Plain string bullet",
+        { "lead": "Bold lead", "t": "with the rest of the line after a dash", "sub": ["a sub-point", "another one"] }
+      ],
+      "aside": "This is the aside strip — for a caveat or a punchline." },
+    { "type": "stats", "kicker": "STATS", "title": "A stats slide",
+      "items": [
+        { "value": "7", "label": "slide types" },
+        { "value": "0", "label": "pip dependencies" },
+        { "value": "16:9", "label": "aspect ratio" }
+      ],
+      "note": "Values stay short; labels carry the meaning." },
+    { "type": "columns", "kicker": "COLUMNS", "title": "A columns slide",
+      "items": [
+        { "h": "Card one", "body": "Body copy for the first card." },
+        { "h": "Card two", "body": ["Bodies can be", "a list of paragraphs."] },
+        { "h": "Card three", "body": "Max three cards." }
+      ] },
+    { "type": "quote", "text": "A deck is an argument, not a document.", "attribution": "SKILL.md" },
+    { "type": "closing", "title": "That's decksmith", "lines": ["python3 build_deck.py spec.json out.pptx"] }
+  ]
+}
